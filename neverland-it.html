@@ -1,41 +1,46 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="it">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <title>Neverland – Un Nuovo Viaggio</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff2d8">
+  <meta name="description" content="Un’avventura verso l’isola che non c’è: magia, scoperte e un nuovo viaggio da iniziare.">
+  <title>L’isola che non c’è – Un nuovo viaggio | Michele Artioli</title>
   <style>
-    body { font-family: Arial, sans-serif; max-width: 820px; margin: 0 auto; padding: 32px; line-height: 1.5; }
-    .card { border: 1px solid #ddd; border-radius: 12px; padding: 20px; }
-    img { width: 100%; border-radius: 12px; display:block; }
-    .btn { display:inline-block; padding: 12px 16px; border-radius: 10px; background:#111; color:#fff; text-decoration:none; margin-top: 14px; }
-    .muted { color:#666; font-size: 14px; margin-top: 18px; }
-    .toplinks a { color:#111; text-decoration:none; margin-right: 12px; font-size:14px; }
+    *{box-sizing:border-box}
+    body{margin:0;background:#fff2d8;color:#394357;font:16px/1.6 system-ui,sans-serif}
+    header,footer{background:#fffaf1}
+    .wrap{width:min(calc(100% - 32px),920px);margin:auto}
+    header a{display:inline-flex;align-items:center;gap:10px;min-height:64px;color:#293b60;font-weight:700;text-decoration:none}
+    header img{width:42px;height:42px;object-fit:contain}
+    main{padding:36px 0 46px}
+    .card{display:grid;grid-template-columns:minmax(0,250px) minmax(0,1fr);align-items:center;gap:clamp(20px,5vw,45px);padding:clamp(18px,4vw,36px);background:#fffaf1;border:1px solid #ead5b3;border-radius:22px;box-shadow:0 9px 26px #59452218}
+    .cover{display:block;width:min(100%,250px);height:auto;margin:auto;border-radius:10px;box-shadow:0 7px 18px #0002}
+    h1{font:700 clamp(2.35rem,6vw,4rem)/1.07 Georgia,serif;margin:0;color:#293b60}
+    .byline{margin:.4em 0 1.2em;color:#78512f;font-weight:650}
+    .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+    .button{display:inline-block;padding:11px 18px;min-height:44px;background:#293b60;color:white;border:2px solid #293b60;border-radius:30px;text-decoration:none;font-weight:700;text-align:center}
+    .button.secondary{background:transparent;color:#293b60}
+    a:focus-visible{outline:3px solid #986632;outline-offset:4px}
+    .button:hover{background:#405b86;color:white}
+    footer{padding:18px 0;color:#394357}
+    footer a{color:inherit;margin-right:12px}
+    @media(max-width:600px){main{padding:20px 0 28px}.card{grid-template-columns:1fr}.cover{width:min(100%,185px)}.actions>.button{flex:1 1 155px}}
+
+    .card {border-top:5px solid #293b60}
+    .edition {font-size:.875rem;margin:16px 0 0}
   </style>
 </head>
 <body>
-  <div class="toplinks">
-    <a href="index.html">Home</a>
-    <a href="privacy.html">Privacy</a>
-    <a href="terms.html">Termini</a>
-  </div>
-
-  <h1>Neverland – Un Nuovo Viaggio</h1>
-
-  <div class="card">
-    <img src="images/neverland/Neverland01.jpg" alt="Neverland – Un Nuovo Viaggio cover o scena">
-
-    <p>
-      Un’avventura verso l’isola che non c’è: magia, scoperte e un nuovo viaggio da iniziare.
-    </p>
-
-    <a class="btn" href="https://bit.ly/47d30RZ" target="_blank" rel="noopener noreferrer">
-      Acquista su Amazon
-    </a>
-
-    <p class="muted">
-      Se arrivi da Instagram, qui trovi il collegamento diretto al libro.
-    </p>
-  </div>
+  <header><div class="wrap"><a href="index.html#libri"><img src="images/Panda%20Rosso%20e%20Stella%20Dorata.png" alt="">Michele Artioli · Storie che brillano</a></div></header>
+  <main class="wrap"><article class="card">
+    <img class="cover" src="images/isola-che-non-ce.jpg" width="1040" height="1300" alt="Copertina di L’isola che non c’è – Un nuovo viaggio" decoding="async">
+    <div><h1>L’isola che non c’è – Un nuovo viaggio</h1>
+    <p>Un’avventura verso l’isola che non c’è: magia, scoperte e un nuovo viaggio da iniziare.</p>
+    <div class="actions"><a class="button" href="https://www.amazon.it/dp/B0GB8WZJLL">Cartaceo su Amazon.it</a><a class="button secondary" href="https://www.amazon.it/dp/B0G8LX946M">Kindle su Amazon.it</a></div>
+    <p class="edition">La copertina è quella dell’edizione attualmente in vendita.</p>
+    </div>
+  </article></main>
+  <footer><div class="wrap"><a href="index.html#libri">Tutti i libri</a><a href="privacy.html">Privacy</a><a href="terms.html">Termini</a></div></footer>
 </body>
 </html>
